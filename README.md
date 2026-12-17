@@ -2,7 +2,7 @@
 
 # Astra Play · Community
 
-**Genshin Impact на REDMAGIC Astra 2**
+**Genshin Impact на REDMAGIC Astra 2 · Генерация кадров и мониторинг FPS**
 
 ![Version](https://img.shields.io/badge/Community-2.0.4-9575db) ![Android](https://img.shields.io/badge/Android-16-3b9479) ![Device](https://img.shields.io/badge/REDMAGIC-NP06J-514789) ![Root](https://img.shields.io/badge/Root-не_нужен-397ca3)
 
@@ -14,7 +14,9 @@ by wess,creator wess_on
 
 </div>
 
-Выберите профиль и запустите игру одним нажатием. Astra Play применит разрешение и режим генерации кадров, покажет FPS и температуру поверх игры, а после сеанса сохранит графики расхода заряда.
+**Astra Play** — лаунчер Genshin Impact для Android 16. Выберите профиль и разрешение, чтобы запустить игру с генерацией кадров без root. Во время игры можно следить за FPS, температурой и зарядом, а после сеанса — посмотреть графики расхода батареи.
+
+[Настройка по Wi-Fi](#подключение-без-компьютера) · [Подключение по USB](#подключение-через-usb) · [Технологии](#технологии) · [English quick start](#english-quick-start)
 
 > [!IMPORTANT]
 > Поддерживается только **REDMAGIC NP06J** с прошивкой `RedMagicOS11.5.18MR1_NP06J_GB`, Android 16, ARM64, основной пользователь. Нужна международная версия Genshin Impact (`com.miHoYo.GenshinImpact`). На других прошивках применение профилей заблокировано.
@@ -104,6 +106,26 @@ SHA-256 сертификата Community
 `facf658bcc23d50ffbcb78d1d00ee91d474bd734cdaf0f46d854366de47bedf4`
 
 При несовпадении не устанавливайте APK и не выполняйте сопряжение. Сведения об авторе и лицензиях компонентов находятся в assets/AUTHOR.txt, assets/NOTICE.txt и assets/Apache-2.0.txt внутри APK.
+
+## Технологии
+
+![Java](https://img.shields.io/badge/Java-11-B45309?style=flat-square&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![C](https://img.shields.io/badge/C-52468C?style=flat-square&logo=c&logoColor=white) ![Android NDK](https://img.shields.io/badge/Android_NDK-ARM64-227D58?style=flat-square&logo=android&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+| Компонент | Технологии | Назначение |
+| --- | --- | --- |
+| Приложение | **Java**, Android SDK | Интерфейс, игровые профили, оверлей FPS и история сеансов |
+| Системный помощник | **C++**, Android NDK, ARM64 | Применение профиля экрана и восстановление настроек |
+| Беспроводное подключение | **Java**, **C**, JNI | Сопряжение с локальной службой ADB на планшете |
+| Сборка и проверка | **Python**, Bash | Подготовка сборки и проверка содержимого APK |
+
+## English quick start
+
+**Astra Play Community** is a no-root Genshin Impact launcher for the **REDMAGIC Astra 2 (NP06J)**. It offers frame generation, resolution and refresh rate controls, an FPS overlay, and local battery and temperature charts.
+
+1. **Check compatibility.** Only Android 16 firmware `RedMagicOS11.5.18MR1_NP06J_GB` and the global game package `com.miHoYo.GenshinImpact` are supported.
+2. **[Download the APK](https://github.com/wess-on/Astra-Play/releases/tag/v2.0.4)** and verify the signing certificate above. Add the game to Game Space and enable high frame rate mode. Allow notifications and background activity. The overlay needs permission to display over other apps.
+3. **Start the helper.** Use wireless ADB pairing on the tablet or the [USB commands](#подключение-через-usb). For wireless pairing, leave the Android pairing dialog open and enter the six-digit code through the Astra Play notification. Restart the helper after a reboot or app update.
+4. **Try the 144 FPS profile** (Баланс) first. The 165 and 180 FPS profiles are experimental and may cause flickering. FPS values are targets and include generated frames.
 
 ---
 
