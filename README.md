@@ -6,6 +6,8 @@
 
 ![Version](https://img.shields.io/badge/Community-2.0.5-9575db) ![Android](https://img.shields.io/badge/Android-16-3b9479) ![Device](https://img.shields.io/badge/REDMAGIC-NP06J-514789) ![Root](https://img.shields.io/badge/Root-не_нужен-397ca3)
 
+[![VirusTotal 0/61 · 2.0.5](https://img.shields.io/badge/VirusTotal-0%2F61-24845c)](https://www.virustotal.com/gui/file/104a489d22a2ae827c8f42e1219a7f9af51a92e99e954e169eb0ee128367edb6)
+
 **[Скачать APK · 2.0.5](https://github.com/wess-on/Astra-Play/releases/download/v2.0.5/AstraPlay-Community-2.0.5.apk)** &nbsp; · &nbsp; [Все выпуски](https://github.com/wess-on/Astra-Play/releases) &nbsp; · &nbsp; [Discord разработчика](https://discord.com/users/1378771734273982554)
 
 by wess,creator wess_on
@@ -98,6 +100,8 @@ by wess,creator wess_on
 Если вы использовали Wi-Fi, для отмены сопряжения завершите игровой сеанс, выберите AstraPlay в списке сопряжённых устройств Android и нажмите «Забыть». Это не отзывает уже выданные разрешения. Для полного отключения удалите приложение и перезагрузите планшет.
 
 ## Проверка до установки
+
+**[VirusTotal · 0/61](https://www.virustotal.com/gui/file/104a489d22a2ae827c8f42e1219a7f9af51a92e99e954e169eb0ee128367edb6)** — 17 декабря 2026 года ни один из 61 антивирусного движка не пометил `AstraPlay-Community-2.0.5.apk` как вредоносный. Результат относится к этой сборке на дату проверки.
 
 Сравните отпечаток с опубликованным автором через доверенный канал. В Android SDK Build Tools выполните `apksigner verify --verbose --print-certs AstraPlay-Community-2.0.5.apk`. Проверка должна пройти успешно, число подписантов должно быть равно 1.
 
