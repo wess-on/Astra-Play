@@ -4,17 +4,15 @@
 
 **Genshin Impact на REDMAGIC Astra 2 · Генерация кадров и мониторинг FPS**
 
-![Version](https://img.shields.io/badge/Community-2.0.4-9575db) ![Android](https://img.shields.io/badge/Android-16-3b9479) ![Device](https://img.shields.io/badge/REDMAGIC-NP06J-514789) ![Root](https://img.shields.io/badge/Root-не_нужен-397ca3)
+![Version](https://img.shields.io/badge/Community-2.0.5-9575db) ![Android](https://img.shields.io/badge/Android-16-3b9479) ![Device](https://img.shields.io/badge/REDMAGIC-NP06J-514789) ![Root](https://img.shields.io/badge/Root-не_нужен-397ca3)
 
-[![VirusTotal 0/64 · 2.0.4](https://img.shields.io/badge/VirusTotal-0%2F64-24845c)](https://www.virustotal.com/gui/file/b784dbe1de8eea49d0a4b06c87296e2ad0c38d333f302b2266dc0b9c34139633)
-
-**[Скачать APK · 2.0.4](https://github.com/wess-on/Astra-Play/releases/download/v2.0.4/AstraPlay-Community-2.0.4.apk)** &nbsp; · &nbsp; [Все выпуски](https://github.com/wess-on/Astra-Play/releases) &nbsp; · &nbsp; [Discord разработчика](https://discord.com/users/1378771734273982554)
+**[Скачать APK · 2.0.5](https://github.com/wess-on/Astra-Play/releases/download/v2.0.5/AstraPlay-Community-2.0.5.apk)** &nbsp; · &nbsp; [Все выпуски](https://github.com/wess-on/Astra-Play/releases) &nbsp; · &nbsp; [Discord разработчика](https://discord.com/users/1378771734273982554)
 
 by wess,creator wess_on
 
 </div>
 
-**Astra Play** — лаунчер Genshin Impact для Android 16. Выберите профиль и разрешение, чтобы запустить игру с генерацией кадров без root. Во время игры можно следить за FPS, температурой и зарядом, а после сеанса — посмотреть графики расхода батареи.
+**Astra Play** — лаунчер Genshin Impact для Android 16. Выберите профиль, разрешение и режим производительности, чтобы запустить игру с генерацией кадров без root. Во время игры можно следить за FPS, температурой и зарядом, а после сеанса — посмотреть графики расхода батареи.
 
 [Настройка по Wi-Fi](#подключение-без-компьютера) · [Подключение по USB](#подключение-через-usb) · [Технологии](#технологии) · [English quick start](#english-quick-start)
 
@@ -29,18 +27,21 @@ by wess,creator wess_on
 | --- | --- | --- |
 | 60 FPS | Выключена | Для экономии заряда или сравнения с исходным изображением |
 | 120 FPS | ×2 | Для плавного движения с возможностью сохранить родное разрешение |
-| **144 FPS** | **×3** | **«Баланс» для первого запуска** |
-| 165 и 180 FPS | Экспериментальная | Для проверки высокой частоты. Возможны мерцание и графические артефакты |
+| 144 FPS | ×3 | Проверенный повседневный режим |
+| **165 FPS** | **×3** | **Высокая плавность без мерцания, в том числе на родном разрешении** |
+| **174 / 180 FPS** | **×3** | **Максимум плавности на 185 Гц: `58 натив` (174 FPS) без мерцания меню или `60 натив` (180 FPS, возможно краткое эхо закрытия меню)** |
 
-Фактическая частота зависит от игры и прошивки. При артефактах вернитесь к 144 FPS.
+Фактическая частота зависит от игры, выбранного режима производительности и прошивки.
 
-### Планы на следующие версии
+## Новое в 2.0.5
 
-В будущих версиях я постараюсь устранить мерцание и другие графические артефакты в режимах 165 и 180 FPS. Пока не могу назвать срок исправления.
+- **Исправлено мерцание в открытом мире и при поворотах камеры** в режимах выше 144 FPS: **165 FPS** и **174 FPS (`58 натив`)** работают чисто, в том числе на родном разрешении `2400 × 1504`.
+- **Выбор лимита нативных кадров (`58 натив` / `60 натив`)** на карточках «180 Баланс» и «180 Детали»: по умолчанию выбран чистый режим `58 натив` (174 FPS), при желании в одно нажатие можно переключиться на `60 натив` (180 FPS).
+- **Выбор режима производительности на каждой карточке:** `Режим 100` (Эко), `Режим 200` (Баланс), `Режим 300` (Высокий) и `Diablo 400` с раздельным сохранением для каждого профиля.
 
 ## Установка и обновление
 
-Скачайте **AstraPlay-Community-2.0.4.apk** и [проверьте подпись](#проверка-до-установки). Перед обновлением завершите игровой сеанс.
+Скачайте **AstraPlay-Community-2.0.5.apk** и [проверьте подпись](#проверка-до-установки). Перед обновлением завершите игровой сеанс.
 
 Установите APK и разрешите уведомления. Чтобы Astra Play работала во время игры, откройте настройки приложения и выберите «Работа в фоне» → «Разрешено». Для монитора разрешите отображение поверх окон. Добавьте игру в Game Space и включите высокую частоту кадров.
 
@@ -57,7 +58,7 @@ by wess,creator wess_on
 
 ## Подключение через USB
 
-Для **Community 2.0.4** (`dev.wesson.astraplay`) можно запустить того же помощника с компьютера. Wi-Fi и код сопряжения для этого способа не нужны.
+Для **Community 2.0.5** (`dev.wesson.astraplay`) можно запустить того же помощника с компьютера. Wi-Fi и код сопряжения для этого способа не нужны.
 
 1. Скачайте [Android SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools) и распакуйте архив. Откройте терминал в папке `platform-tools`.
 2. В параметрах разработчика планшета включите **отладку по USB**. Подключите один планшет кабелем с передачей данных и разблокируйте экран.
@@ -78,13 +79,14 @@ by wess,creator wess_on
 ./adb -d shell 'unzip -p $(pm path dev.wesson.astraplay | head -1 | cut -d: -f2-) assets/setup.sh | sh'
 ```
 
-Сохраните одинарные кавычки при копировании. Дождитесь сообщения **«Astra Play 2.0.4 готова»**. После этого можно отключить кабель и выключить отладку по USB. Откройте Astra Play и проверьте связь с помощником на вкладке «Настройки».
+Сохраните одинарные кавычки при копировании. Дождитесь сообщения **«Astra Play 2.0.5 готова»**. После этого можно отключить кабель и выключить отладку по USB. Откройте Astra Play и проверьте связь с помощником на вкладке «Настройки».
 
 Если команда не находит APK, проверьте, что Community установлена у основного пользователя. Если помощник просит завершить сеанс, нажмите «Завершить сеанс» в Astra Play и повторите запуск.
 
 ## Во время игры
 
-- Верхняя кнопка запускает последний выбранный профиль. Для первого запуска рекомендуем «Баланс» на 144 FPS. Нажмите на размер в карточке, чтобы выбрать одно из девяти разрешений. Изменение вступит в силу при следующем запуске профиля.
+- Верхняя кнопка запускает последний выбранный профиль. На каждой карточке можно отдельно выбрать разрешение, режим производительности (`100 / 200 / 300 / Diablo 400`), а для профилей 180 FPS — нативный лимит (`58` или `60`). Изменения вступают в силу при следующем запуске профиля.
+- Для режимов 165 / 174 / 180 FPS рекомендуем `Режим 200` (Баланс) или `Режим 300` (Высокий). `Режим 100` (Эко) заметно снижает расход, но может не хватать для максимальных частот на высоком разрешении. `Diablo 400` фиксирует частоты на максимуме и заметно увеличивает нагрев — используйте его с охлаждением.
 - В разделе «Настройки» выберите датчики и одно или два окна. Перетаскивайте окна и нажимайте для смены размера. Знак ≈ означает оценку, звёздочка означает расчёт по множителю. Частота панели в Гц и FPS игры могут отличаться.
 - «Показатели» хранит до 30 сеансов локально. Заряд и мощность относятся ко всему планшету. Запись можно выключить.
 - При сворачивании игры настройки восстанавливаются. Возврат в течение 30 минут возобновляет профиль. Перед сменой приложения для управления экраном или удалением Astra Play нажмите «Завершить сеанс» и дождитесь восстановления. Не запускайте несколько контроллеров одновременно.
@@ -95,14 +97,11 @@ by wess,creator wess_on
 
 Если вы использовали Wi-Fi, для отмены сопряжения завершите игровой сеанс, выберите AstraPlay в списке сопряжённых устройств Android и нажмите «Забыть». Это не отзывает уже выданные разрешения. Для полного отключения удалите приложение и перезагрузите планшет.
 
-
 ## Проверка до установки
 
-**[VirusTotal · 0/64](https://www.virustotal.com/gui/file/b784dbe1de8eea49d0a4b06c87296e2ad0c38d333f302b2266dc0b9c34139633)** — 17 декабря 2026 года ни один из 64 антивирусных движков не пометил `AstraPlay-Community-2.0.4.apk` как вредоносный. Результат относится к этой сборке на дату проверки.
+Сравните отпечаток с опубликованным автором через доверенный канал. В Android SDK Build Tools выполните `apksigner verify --verbose --print-certs AstraPlay-Community-2.0.5.apk`. Проверка должна пройти успешно, число подписантов должно быть равно 1.
 
-Сравните отпечаток с опубликованным автором через доверенный канал. В Android SDK Build Tools выполните `apksigner verify --verbose --print-certs AstraPlay-Community-2.0.4.apk`. Проверка должна пройти успешно, число подписантов должно быть равно 1.
-
-SHA-256 сертификата Community
+SHA-256 сертификата Community  
 `facf658bcc23d50ffbcb78d1d00ee91d474bd734cdaf0f46d854366de47bedf4`
 
 При несовпадении не устанавливайте APK и не выполняйте сопряжение. Сведения об авторе и лицензиях компонентов находятся в assets/AUTHOR.txt, assets/NOTICE.txt и assets/Apache-2.0.txt внутри APK.
@@ -120,12 +119,12 @@ SHA-256 сертификата Community
 
 ## English quick start
 
-**Astra Play Community** is a no-root Genshin Impact launcher for the **REDMAGIC Astra 2 (NP06J)**. It offers frame generation, resolution and refresh rate controls, an FPS overlay, and local battery and temperature charts.
+**Astra Play Community** is a no-root Genshin Impact launcher for the **REDMAGIC Astra 2 (NP06J)**. It offers frame generation, resolution, refresh rate, and performance mode controls, an FPS overlay, and local battery and temperature charts.
 
 1. **Check compatibility.** Only Android 16 firmware `RedMagicOS11.5.18MR1_NP06J_GB` and the global game package `com.miHoYo.GenshinImpact` are supported.
-2. **[Download the APK](https://github.com/wess-on/Astra-Play/releases/tag/v2.0.4)** and verify the signing certificate above. Add the game to Game Space and enable high frame rate mode. Allow notifications and background activity. The overlay needs permission to display over other apps.
+2. **[Download the APK](https://github.com/wess-on/Astra-Play/releases/tag/v2.0.5)** and verify the signing certificate above. Add the game to Game Space and enable high frame rate mode. Allow notifications and background activity. The overlay needs permission to display over other apps.
 3. **Start the helper.** Use wireless ADB pairing on the tablet or the [USB commands](#подключение-через-usb). For wireless pairing, leave the Android pairing dialog open and enter the six-digit code through the Astra Play notification. Restart the helper after a reboot or app update.
-4. **Try the 144 FPS profile** (Баланс) first. The 165 and 180 FPS profiles are experimental and may cause flickering. FPS values are targets and include generated frames.
+4. **Choose your profile.** `165 FPS` and `174 FPS (58 native)` run cleanly without world or menu flickering, including at native `2400 × 1504`. You can also switch to `60 native (180 FPS)` and choose per-profile performance modes (`100 / 200 / 300 / Diablo 400`) directly on each card. FPS values are targets and include generated frames.
 
 ---
 
