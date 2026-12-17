@@ -41,6 +41,10 @@ by wess,creator wess_on
 - **Выбор лимита нативных кадров (`58 натив` / `60 натив`)** на карточках «180 Баланс» и «180 Детали»: по умолчанию выбран чистый режим `58 натив` (174 FPS), при желании в одно нажатие можно переключиться на `60 натив` (180 FPS).
 - **Выбор режима производительности на каждой карточке:** `Режим 100` (Эко), `Режим 200` (Баланс), `Режим 300` (Высокий) и `Diablo 400` с раздельным сохранением для каждого профиля.
 
+### Скоро
+
+В ближайших обновлениях планируется добавить поддержку других игр — в первую очередь **Honkai: Star Rail** и других игр серии Honkai.
+
 ## Установка и обновление
 
 Скачайте **AstraPlay-Community-2.0.5.apk** и [проверьте подпись](#проверка-до-установки). Перед обновлением завершите игровой сеанс.
@@ -129,6 +133,8 @@ SHA-256 сертификата Community
 2. **[Download the APK](https://github.com/wess-on/Astra-Play/releases/tag/v2.0.5)** and verify the signing certificate above. Add the game to Game Space and enable high frame rate mode. Allow notifications and background activity. The overlay needs permission to display over other apps.
 3. **Start the helper.** Use wireless ADB pairing on the tablet or the [USB commands](#подключение-через-usb). For wireless pairing, leave the Android pairing dialog open and enter the six-digit code through the Astra Play notification. Restart the helper after a reboot or app update.
 4. **Choose your profile.** `165 FPS` and `174 FPS (58 native)` run cleanly without world or menu flickering, including at native `2400 × 1504`. You can also switch to `60 native (180 FPS)` and choose per-profile performance modes (`100 / 200 / 300 / Diablo 400`) directly on each card. FPS values are targets and include generated frames.
+
+Support for more games — starting with **Honkai: Star Rail** and other Honkai titles — is planned in upcoming updates.
 
 ---
 
