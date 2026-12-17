@@ -6,6 +6,8 @@
 
 ![Version](https://img.shields.io/badge/Community-2.0.4-9575db) ![Android](https://img.shields.io/badge/Android-16-3b9479) ![Device](https://img.shields.io/badge/REDMAGIC-NP06J-514789) ![Root](https://img.shields.io/badge/Root-не_нужен-397ca3)
 
+[![VirusTotal 0/64 · 2.0.4](https://img.shields.io/badge/VirusTotal-0%2F64-24845c)](https://www.virustotal.com/gui/file/b784dbe1de8eea49d0a4b06c87296e2ad0c38d333f302b2266dc0b9c34139633)
+
 **[Скачать APK · 2.0.4](https://github.com/wess-on/Astra-Play/releases/download/v2.0.4/AstraPlay-Community-2.0.4.apk)** &nbsp; · &nbsp; [Все выпуски](https://github.com/wess-on/Astra-Play/releases) &nbsp; · &nbsp; [Discord разработчика](https://discord.com/users/1378771734273982554)
 
 by wess,creator wess_on
@@ -93,6 +95,8 @@ by wess,creator wess_on
 
 
 ## Проверка до установки
+
+**[VirusTotal · 0/64](https://www.virustotal.com/gui/file/b784dbe1de8eea49d0a4b06c87296e2ad0c38d333f302b2266dc0b9c34139633)** — 17 декабря 2026 года ни один из 64 антивирусных движков не пометил `AstraPlay-Community-2.0.4.apk` как вредоносный. Результат относится к этой сборке на дату проверки.
 
 Сравните отпечаток с опубликованным автором через доверенный канал. В Android SDK Build Tools выполните `apksigner verify --verbose --print-certs AstraPlay-Community-2.0.4.apk`. Проверка должна пройти успешно, число подписантов должно быть равно 1.
 
