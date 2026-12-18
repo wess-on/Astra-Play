@@ -6,7 +6,7 @@
 
 ![Version](https://img.shields.io/badge/Community-2.0.5-9575db) ![Android](https://img.shields.io/badge/Android-16-3b9479) ![Device](https://img.shields.io/badge/REDMAGIC-NP06J-514789) ![Root](https://img.shields.io/badge/Root-не_нужен-397ca3)
 
-[![VirusTotal 0/61 · 2.0.5](https://img.shields.io/badge/VirusTotal-0%2F61-24845c)](https://www.virustotal.com/gui/file/15250004ba0cd31fafa71aea031b82e7c223fcf8dd7dd235034d709a0476618d)
+[![VirusTotal 1/65 · 2.0.5](https://img.shields.io/badge/VirusTotal-1%2F65_(PUA)-397ca3)](https://www.virustotal.com/gui/file/968eb49cfbfa4027a2e567d843becdbdec8cfb767ada992f21972809dbdaeca4)
 
 **[Скачать APK · 2.0.5](https://github.com/wess-on/Astra-Play/releases/download/v2.0.5/AstraPlay-Community-2.0.5.apk)** &nbsp; · &nbsp; [Все выпуски](https://github.com/wess-on/Astra-Play/releases) &nbsp; · &nbsp; [Discord разработчика](https://discord.com/users/1378771734273982554)
 
@@ -41,6 +41,7 @@ by wess,creator wess_on
 - **Выбор лимита нативных кадров (`58 натив` / `60 натив`)** на карточках «180 Баланс» и «180 Детали»: по умолчанию выбран чистый режим `58 натив` (174 FPS), при желании в одно нажатие можно переключиться на `60 натив` (180 FPS).
 - **Выбор режима производительности на каждой карточке:** `Режим 100` (Эко), `Режим 200` (Баланс), `Режим 300` (Высокий) и `Diablo 400` с раздельным сохранением для каждого профиля.
 - **7 языков интерфейса:** Русский, English, Deutsch, Français, Español, Chinese и Japanese (автоопределение по системе или выбор вручную в «Настройках»).
+- **Монитор для всех игр:** запуск оверлея FPS, температур CPU/GPU/батареи и мощности поверх любой игры без изменения настроек экрана.
 
 ### Скоро
 
@@ -106,7 +107,11 @@ by wess,creator wess_on
 
 ## Проверка до установки
 
-**[VirusTotal · 0/61](https://www.virustotal.com/gui/file/15250004ba0cd31fafa71aea031b82e7c223fcf8dd7dd235034d709a0476618d)** — 17 декабря 2026 года ни один из 61 антивирусного движка не пометил `AstraPlay-Community-2.0.5.apk` как вредоносный. Результат относится к этой сборке на дату проверки.
+**[VirusTotal · 1/65 (64/65 чистые)](https://www.virustotal.com/gui/file/968eb49cfbfa4027a2e567d843becdbdec8cfb767ada992f21972809dbdaeca4)** — 19 декабря 2026 года 64 из 65 антивирусных движков (включая Kaspersky, ESET, Google, Microsoft, Avast, DrWeb и основной Bitdefender) не обнаружили угроз в `AstraPlay-Community-2.0.5.apk`.
+
+> [!NOTE]
+> **Почему у `BitDefenderFalx` есть метка `Android.Riskware.GenericML.mZE`?**
+> Это **не вирус**, а автоматическая ML-эвристика категории `PUA` (*Potentially Unwanted App* — «системная утилита с расширенными правами»). Нейросеть `BitDefenderFalx` регулярно ставит такую метку любым no-root ADB-утилитам (как Shizuku, LADB и аналоги), которые сочетают три признака: локальный ADB-помощник внутри APK, разрешения `WRITE_SECURE_SETTINGS` / `DUMP` / оверлей поверх окон и защиту закрытого кода от обратной разработки (обфускация и проверка целостности прошивки). Приложение не выходит в интернет (подключение только к локальному `127.0.0.1`), не собирает данные и не трогает файлы или память игры.
 
 Сравните отпечаток с опубликованным автором через доверенный канал. В Android SDK Build Tools выполните `apksigner verify --verbose --print-certs AstraPlay-Community-2.0.5.apk`. Проверка должна пройти успешно, число подписантов должно быть равно 1.
 
