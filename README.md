@@ -6,7 +6,7 @@
 
 ![Version](https://img.shields.io/badge/Community-2.0.5-9575db) ![Android](https://img.shields.io/badge/Android-16-3b9479) ![Device](https://img.shields.io/badge/REDMAGIC-NP06J-514789) ![Root](https://img.shields.io/badge/Root-не_нужен-397ca3)
 
-[![VirusTotal 0/61 · 2.0.5](https://img.shields.io/badge/VirusTotal-0%2F61-24845c)](https://www.virustotal.com/gui/file/f19ced43433fe427596046b990930dd90bcfb7f5a8561719b0ad547ba00091f2)
+[![VirusTotal 0/61 · 2.0.5](https://img.shields.io/badge/VirusTotal-0%2F61-24845c)](https://www.virustotal.com/gui/file/52c15c8cf90ca5cef06a7b1cd9e20049da2ffe11e8dcfc7c2f44998427c974af)
 
 **[Скачать APK · 2.0.5](https://github.com/wess-on/Astra-Play/releases/download/v2.0.5/AstraPlay-Community-2.0.5.apk)** &nbsp; · &nbsp; [Все выпуски](https://github.com/wess-on/Astra-Play/releases) &nbsp; · &nbsp; [Discord разработчика](https://discord.com/users/1378771734273982554)
 
@@ -40,6 +40,7 @@ by wess,creator wess_on
 - **Исправлено мерцание в открытом мире и при поворотах камеры** в режимах выше 144 FPS: **165 FPS** и **174 FPS (`58 натив`)** работают чисто, в том числе на родном разрешении `2400 × 1504`.
 - **Выбор лимита нативных кадров (`58 натив` / `60 натив`)** на карточках «180 Баланс» и «180 Детали»: по умолчанию выбран чистый режим `58 натив` (174 FPS), при желании в одно нажатие можно переключиться на `60 натив` (180 FPS).
 - **Выбор режима производительности на каждой карточке:** `Режим 100` (Эко), `Режим 200` (Баланс), `Режим 300` (Высокий) и `Diablo 400` с раздельным сохранением для каждого профиля.
+- **5 языков интерфейса:** Русский, English, 中文, 日本語 и Español (автоопределение по системе или выбор вручную в «Настройках»).
 
 ### Скоро
 
@@ -105,7 +106,7 @@ by wess,creator wess_on
 
 ## Проверка до установки
 
-**[VirusTotal · 0/61](https://www.virustotal.com/gui/file/f19ced43433fe427596046b990930dd90bcfb7f5a8561719b0ad547ba00091f2)** — 17 декабря 2026 года ни один из 61 антивирусного движка не пометил `AstraPlay-Community-2.0.5.apk` как вредоносный. Результат относится к этой сборке на дату проверки.
+**[VirusTotal · 0/61](https://www.virustotal.com/gui/file/52c15c8cf90ca5cef06a7b1cd9e20049da2ffe11e8dcfc7c2f44998427c974af)** — 17 декабря 2026 года ни один из 61 антивирусного движка не пометил `AstraPlay-Community-2.0.5.apk` как вредоносный. Результат относится к этой сборке на дату проверки.
 
 Сравните отпечаток с опубликованным автором через доверенный канал. В Android SDK Build Tools выполните `apksigner verify --verbose --print-certs AstraPlay-Community-2.0.5.apk`. Проверка должна пройти успешно, число подписантов должно быть равно 1.
 
