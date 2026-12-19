@@ -2,9 +2,9 @@
 
 # Astra Play · Community
 
-**Genshin Impact на REDMAGIC Astra 2 · Генерация кадров и мониторинг FPS**
+**Genshin Impact на REDMAGIC Astra 2 (NP06J) · 120 / 144 / 165 / 174 FPS без root**
 
-![Version](https://img.shields.io/badge/Community-2.0.5-9575db) ![Android](https://img.shields.io/badge/Android-16-3b9479) ![Device](https://img.shields.io/badge/REDMAGIC-NP06J-514789) ![Root](https://img.shields.io/badge/Root-не_нужен-397ca3)
+![Version](https://img.shields.io/badge/Community-2.0.5-9575db) ![Android](https://img.shields.io/badge/Android-16-3b9479) ![Device](https://img.shields.io/badge/REDMAGIC-NP06J-514789) ![Root](https://img.shields.io/badge/Root-не_нужен-397ca3) ![Display](https://img.shields.io/badge/Panel-185Hz-6b5b95)
 
 [![VirusTotal 1/65 · 2.0.5](https://img.shields.io/badge/VirusTotal-1%2F65_(PUA)-397ca3)](https://www.virustotal.com/gui/file/968eb49cfbfa4027a2e567d843becdbdec8cfb767ada992f21972809dbdaeca4)
 
@@ -14,12 +14,12 @@ by wess,creator wess_on
 
 </div>
 
-**Astra Play** — лаунчер Genshin Impact для Android 16. Выберите профиль, разрешение и режим производительности, чтобы запустить игру с генерацией кадров без root. Во время игры можно следить за FPS, температурой и зарядом, а после сеанса — посмотреть графики расхода батареи.
+**Astra Play** — лаунчер и утилита мониторинга для **Genshin Impact** на игровом планшете **REDMAGIC Astra 2 (`NP06J`, Snapdragon 8 Elite Gen 5 / SM8850P, 185 Гц)** с **Android 16** без root. Приложение управляет штатной аппаратной генерацией кадров (frame generation / frame interpolation), разрешением, частотой обновления экрана и режимами производительности (`100 / 200 / 300 / Diablo 400`), а также показывает оверлей FPS, температур и энергопотребления и сохраняет локальные графики сеансов.
 
-[Настройка по Wi-Fi](#подключение-без-компьютера) · [Подключение по USB](#подключение-через-usb) · [Технологии](#технологии) · [English quick start](#english-quick-start)
+[С какого профиля начать](#с-какого-профиля-начать) · [Почему потолок 174 FPS](#почему-чистый-потолок--174-fps-а-не-180) · [Настройка по Wi-Fi](#подключение-без-компьютера) · [USB](#подключение-через-usb) · [FAQ](#частые-вопросы-faq) · [English Guide](#english-guide)
 
 > [!IMPORTANT]
-> Поддерживается только **REDMAGIC NP06J** с прошивкой `RedMagicOS11.5.18MR1_NP06J_GB`, Android 16, ARM64, основной пользователь. Нужна международная версия Genshin Impact (`com.miHoYo.GenshinImpact`). На других прошивках применение профилей заблокировано.
+> Поддерживается только **REDMAGIC Astra 2 (`NP06J`)** с прошивкой `RedMagicOS11.5.18MR1_NP06J_GB`, Android 16, ARM64, основной пользователь. Нужна международная версия Genshin Impact (`com.miHoYo.GenshinImpact`). На других прошивках (включая CN-сборки *RedMagic Gaming Tablet 5 Pro*) применение профилей заблокировано из соображений совместимости.
 
 ![Девять игровых профилей и выбор разрешения в Astra Play Community](docs/profiles.png)
 
@@ -29,23 +29,56 @@ by wess,creator wess_on
 | --- | --- | --- |
 | 60 FPS | Выключена | Для экономии заряда или сравнения с исходным изображением |
 | 120 FPS | ×2 | Для плавного движения с возможностью сохранить родное разрешение |
-| 144 FPS | ×3 | Проверенный повседневный режим |
-| **165 FPS** | **×3** | **Высокая плавность без мерцания, в том числе на родном разрешении** |
-| **174 / 180 FPS** | **×3** | **Максимум плавности на 185 Гц: `58 натив` (174 FPS) без мерцания меню или `60 натив` (180 FPS, возможно краткое эхо закрытия меню)** |
+| 144 FPS | ×3 | Проверенный повседневный режим (`48 × 3`, идеальное совпадение с 144 Гц) |
+| **165 FPS** | **×3** | **Высокая плавность без мерцания (`55 × 3`), в том числе на родном разрешении** |
+| **174 FPS** *(рекомендуется выше 165)* | **×3** | **Чистый потолок аппаратной генерации без root (`58 натив`, ~173–174 FPS на 185 Гц, без эха меню)** |
+| 180 FPS *(экспериментально)* | ×3 | `60 натив`: возможны краткое эхо закрытого меню и сбойный fallback на стороне прошивки |
 
 Фактическая частота зависит от игры, выбранного режима производительности и прошивки.
+
+## Почему чистый потолок — 174 FPS, а не 180?
+
+По результатам аудита прошивки `RedMagicOS11.5.18MR1_NP06J_GB` (без модификации системы и без root) установлено точное поведение аппаратного конвейера `×3`:
+
+- В **самом Genshin Impact на Android** официально доступно только **60 FPS** (`120 FPS` в меню игры поддерживается только на iOS).
+- **120 FPS (`×2`)** и **144 FPS (`×3`, `48 × 3`)** — штатные режимы генерации, под которые изначально настроена прошивка.
+- На уровне системного пайплайна и DSP-прошивки планшета генерация **`×3`** рассчитана на входной поток **не выше `57` целочисленных кадров в секунду**:
+  - при **`55 натив` (`165 FPS`)** и **`58 натив` (~`173–174 FPS`, фактически ~`57.5–57.8` входных FPS)** аппаратная интерполяция `×3` работает **чисто и без ошибок**;
+  - при **`59–60 натив` (`177–180 FPS`)** прошивка уводит входной поток в неподдерживаемый режим — на стороне DSP срывается обработка кадров, и вместо полноценной интерполяции запускается аварийное копирование буферов. На плавном движении в открытом мире это почти не бросается в глаза, но при резкой смене сцены (закрытие меню, карты, инвентаря, диалога) даёт заметное **«эхо закрытого меню»**.
+- Разница между `173–174` и `180 FPS` — всего **`~0.23 мс` на кадр (~4%)**, зато на **`58 натив` (`174 FPS`)** вы получаете **настоящую чистую аппаратную генерацию `×3`**, без артефактов и без риска brick/wipe от разблокировки загрузчика.
+- **Прошивка или железо?** Это ограничение **именно прошивки** (потенциал `SM8850P` позволяет больше), тогда как физический предел самой OLED-матрицы `NP06J` — **`185 Гц`**.
 
 ## Новое в 2.0.5
 
 - **Исправлено мерцание в открытом мире и при поворотах камеры** в режимах выше 144 FPS: **165 FPS** и **174 FPS (`58 натив`)** работают чисто, в том числе на родном разрешении `2400 × 1504`.
-- **Выбор лимита нативных кадров (`58 натив` / `60 натив`)** на карточках «180 Баланс» и «180 Детали»: по умолчанию выбран чистый режим `58 натив` (174 FPS), при желании в одно нажатие можно переключиться на `60 натив` (180 FPS).
+- **Выбор лимита нативных кадров (`58 натив` / `60 натив`)** на карточках «180 Баланс» и «180 Детали»: по умолчанию выбран чистый режим `58 натив` (~173–174 FPS), при желании можно вручную переключиться на экспериментальные `60 натив` (180 FPS).
 - **Выбор режима производительности на каждой карточке:** `Режим 100` (Эко), `Режим 200` (Баланс), `Режим 300` (Высокий) и `Diablo 400` с раздельным сохранением для каждого профиля.
 - **7 языков интерфейса:** Русский, English, Deutsch, Français, Español, Chinese и Japanese (автоопределение по системе или выбор вручную в «Настройках»).
 - **Монитор для всех игр:** запуск оверлея FPS, температур CPU/GPU/батареи и мощности поверх любой игры без изменения настроек экрана.
 
-### Скоро
+### В планах
 
-В ближайших обновлениях планируется добавить поддержку других игр — в первую очередь **Honkai: Star Rail** и других игр серии Honkai.
+Исследуется перенос методики (генерация кадров `×2` и `×3` с удержанием чистого лимита) на другие игры — в первую очередь **Honkai: Star Rail** и другие проекты серии Honkai, а также проверка совместимости с популярными эмуляторами. Для игр с нативным лимитом выше 60 FPS дополнительно планируется проверить режим **`×2`** (вплоть до потолка панели `185 Гц`).
+
+## Частые вопросы (FAQ)
+
+**Нужен ли root или разблокировка загрузчика?**  
+Нет. Astra Play работает полностью без root через однократное локальное сопряжение беспроводного ADB (или команду по USB). После перезагрузки планшета нужно лишь повторно запустить помощника.
+
+**Почему нельзя исправить `180 FPS` (`60 × 3`) без root?**  
+Порог входного FPS для `×3` зашит в системных библиотеках только для чтения и в подписанной прошивке DSP (`SM8850P`). Без root изменить его невозможно; внешний программный генератор через захват экрана добавил бы задержку, нагрев и нагрузку на GPU, сведя на нет весь смысл аппаратной генерации.
+
+**Есть ли генерация `×4`?**  
+Нет. В текущей прошивке `RedMagicOS11.5.18MR1_NP06J_GB` реализованы только множители **`×2`** и **`×3`**.
+
+**Модифицирует ли Astra Play файлы или память игры? Безопасно ли это?**  
+Нет. Приложение не трогает APK игры, не внедряется в её процесс и не меняет память — используются только штатные системные настройки и интерфейсы Android/прошивки. В интернет Astra Play не выходит (подключение идёт только к локальному `127.0.0.1`).
+
+**Какой профиль лучше выбрать для повседневной игры?**  
+Для лучшего баланса стабильности и нагрева — **144 FPS (`48 × 3`)** или **165 FPS (`55 × 3`)** в `Режим 200`. Для максимума плавности на `185 Гц` без артефактов меню — **174 FPS (`58 натив`)**.
+
+**Поддерживаются ли другие планшеты RedMagic или CN-версия?**  
+Текущая сборка намеренно привязана к точной прошивке `RedMagicOS11.5.18MR1_NP06J_GB` (международная **REDMAGIC Astra 2 / NP06J**), чтобы исключить сбои на несовместимых сборках и моделях (включая прошлую NP05J и китайскую *RedMagic Gaming Tablet 5 Pro*).
 
 ## Установка и обновление
 
@@ -131,16 +164,47 @@ SHA-256 сертификата Community
 | Беспроводное подключение | **Java**, **C**, JNI | Сопряжение с локальной службой ADB на планшете |
 | Сборка и проверка | **Python**, Bash | Подготовка сборки и проверка содержимого APK |
 
-## English quick start
+## English Guide
 
-**Astra Play Community** is a no-root Genshin Impact launcher for the **REDMAGIC Astra 2 (NP06J)**. It offers frame generation, resolution, refresh rate, and performance mode controls, an FPS overlay, and local battery and temperature charts.
+**Astra Play Community** is a **no-root Genshin Impact frame generation launcher and FPS monitor** for the **REDMAGIC Astra 2 (`NP06J`, Snapdragon 8 Elite Gen 5 / SM8850P, 185 Hz OLED, Android 16)**. It manages native hardware frame interpolation (`×2` / `×3`), resolution, display refresh rate locking, and per-profile performance modes (`100 / 200 / 300 / Diablo 400`), plus a floating FPS/temperature/power overlay and local session graphs.
 
-1. **Check compatibility.** Only Android 16 firmware `RedMagicOS11.5.18MR1_NP06J_GB` and the global game package `com.miHoYo.GenshinImpact` are supported.
-2. **[Download the APK](https://github.com/wess-on/Astra-Play/releases/tag/v2.0.5)** and verify the signing certificate above. Add the game to Game Space and enable high frame rate mode. Allow notifications and background activity. The overlay needs permission to display over other apps.
-3. **Start the helper.** Use wireless ADB pairing on the tablet or the [USB commands](#подключение-через-usb). For wireless pairing, leave the Android pairing dialog open and enter the six-digit code through the Astra Play notification. Restart the helper after a reboot or app update.
-4. **Choose your profile.** `165 FPS` and `174 FPS (58 native)` run cleanly without world or menu flickering, including at native `2400 × 1504`. You can also switch to `60 native (180 FPS)` and choose per-profile performance modes (`100 / 200 / 300 / Diablo 400`) directly on each card. FPS values are targets and include generated frames.
+> [!IMPORTANT]
+> Only the **global REDMAGIC Astra 2 (`NP06J`)** running **`RedMagicOS11.5.18MR1_NP06J_GB`** (Android 16, ARM64, primary user) and the global package **`com.miHoYo.GenshinImpact`** are supported. Profile switching is intentionally blocked on other firmware builds and variants (including the previous NP05J and CN *RedMagic Gaming Tablet 5 Pro*).
 
-Support for more games — starting with **Honkai: Star Rail** and other Honkai titles — is planned in upcoming updates.
+### Available FPS Profiles
+
+| Target | Mode | Notes |
+| --- | --- | --- |
+| 60 FPS | Off | Battery-saving / native baseline |
+| 120 FPS | ×2 | Smooth motion with native resolution support |
+| 144 FPS | ×3 | Rock-solid daily driver (`48 × 3`, matched 1:1 to 144 Hz) |
+| **165 FPS** | **×3** | **Clean, flicker-free (`55 × 3`), including native `2400 × 1504`** |
+| **174 FPS** *(recommended)* | **×3** | **True clean no-root ceiling (`58 native`, ~173–174 FPS on 185 Hz, zero menu echo)** |
+| 180 FPS *(experimental)* | ×3 | `60 native`: may show brief closed-menu echo due to firmware fallback |
+
+### Why 174 FPS instead of 180 FPS? (No-root ceiling)
+
+- On Android, **Genshin Impact natively caps at 60 FPS** in the in-game settings (`120 FPS` is official on iOS only).
+- On `RedMagicOS11.5.18MR1_NP06J_GB`, the tablet's built-in hardware **`×3`** interpolation pipeline only processes input streams cleanly **below `58` integer FPS**.
+  - **`55 native` (165 FPS)** and **`58 native` (~173–174 FPS)** run cleanly with **error-free hardware `×3` interpolation**.
+  - Pushing **`59–60 native` (177–180 FPS)** triggers a firmware-level failure on the DSP side, causing emergency buffer-copy fallback. This is subtle during smooth open-world camera movement, but produces a visible **"closed menu echo"** after sudden scene transitions (closing menus, maps, inventory, or dialogs).
+- The difference between `~173–174` and `180 FPS` is only **`~0.23 ms` per frame (~4%)**, while `58 native` delivers genuine hardware `×3` interpolation with zero visual echo and **no root / bootloader unlock required**.
+- **`×4` interpolation** is not implemented in this firmware (`×2` and `×3` only), and the panel's physical maximum refresh rate is **`185 Hz`**.
+
+### Quick Start
+
+1. **Check compatibility:** `RedMagicOS11.5.18MR1_NP06J_GB` and `com.miHoYo.GenshinImpact`.
+2. **[Download AstraPlay-Community-2.0.5.apk](https://github.com/wess-on/Astra-Play/releases/tag/v2.0.5)** and verify the SHA-256 certificate fingerprint above (`VirusTotal: 1/65`, 64/65 clean — see the note above explaining the `BitDefenderFalx` PUA heuristic for no-root ADB tools).
+3. **Prepare the tablet:** Add Genshin Impact to Game Space and enable high frame rate mode. Allow notifications, background activity, and (for the FPS overlay) display over other apps.
+4. **Start the helper (no root):** Either pair locally over **Wireless Debugging** on the tablet (leave the pairing dialog open and enter the 6-digit code in the Astra Play notification) or run the [USB ADB setup command](#подключение-через-usb). Restart the helper after a reboot or app update.
+5. **Play:** Choose your profile, resolution, performance mode (`100 / 200 / 300 / Diablo 400`), and native cap (`58 native` recommended). All settings restore automatically when you minimize or exit the game.
+
+### Safety & FAQ
+
+- **Does it modify the game or require root?** No. Astra Play never touches the game APK, memory, or network traffic — it only connects to local ADB (`127.0.0.1`) to apply standard system settings and read diagnostics.
+- **No internet access:** Zero telemetry, zero analytics, zero external servers.
+- **Other games & emulators:** Support for more titles — starting with **Honkai: Star Rail** and other Honkai games — plus testing on PC emulators and `×2` modes for native 90+ FPS games is planned.
+- **7 UI languages:** English, Русский, Deutsch, Français, Español, 中文, 日本語.
 
 ---
 
