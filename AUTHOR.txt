@@ -1,4 +1,4 @@
-Astra Play Community 2.0.5
+Astra Play Community 2.0.6
 by wess,creator wess_on
 https://discord.com/users/1378771734273982554
 dev.wesson.astraplay
@@ -8,4 +8,4 @@ SHA-256 сертификата facf658bcc23d50ffbcb78d1d00ee91d474bd734cdaf0f46d
 Не удаляйте сведения об авторе и не выдавайте чужую работу за свою.
 Условия сторонних компонентов приведены в NOTICE.txt и Apache-2.0.txt.
 
-SHA-256 списка исходных файлов: d0e56908ebf46e164d7e4b57075a774029a457954fd78cfc2c5464f0c292bf8f
+SHA-256 списка исходных файлов: f753ae793fb0d118662bfacc6546aed390fde1ffcd37463f89e13204cf11ad0f
